@@ -1,0 +1,170 @@
+{
+  "uuid": "d4f235007dce69a011fce03443c23dcf",
+  "path": "Offline/PCB_WaterSensor_80mm_4",
+  "name": "PCB_WaterSensor_80mm_4",
+  "content": "",
+  "created_at": "2026-01-02 19:56:43",
+  "updated_at": "2026-01-04 18:02:22",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "b1c0dbd3f84e583d415e05271f2f3e0c",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "17ea32d0d0884a90b645c83848cd4d5c": 1,
+        "9b1cbeb61aca47f481b5431a4d53fae6": 40,
+        "407eb5c38d0c4299b12b8b09bed4aaae": 2,
+        "d06dd0f02f73426da014753a13ff8a5d": 4,
+        "ad35f6a61b304a1db5b681779ad69e97": 4,
+        "3ec47ab5c939409ba4d5ff20982f7576": 12,
+        "d9e416fff7b74e4db6ba67bc60466fc1": 1,
+        "73ba15d419064da1abce1fcc9bde7a52": 40
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "100nF",
+          4,
+          "C0402",
+          "CA1,CB1,CC1,CD1",
+          {
+            "Manufacturer Part": "CC0402MRY5V7BB104",
+            "Manufacturer": "YAGEO(国巨)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C327273"
+          }
+        ],
+        [
+          "4.7uF",
+          4,
+          "C0402",
+          "CA2,CB2,CC2,CD2",
+          {
+            "Manufacturer Part": "CC0402KRX5R6BB475",
+            "Manufacturer": "YAGEO(国巨)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C326586"
+          }
+        ],
+        [
+          "ZX-HY2.0-4PWZ-Y",
+          1,
+          "CONN-TH_ZX-HY2.0-4PWZ-Y",
+          "CN1",
+          {
+            "Manufacturer Part": "ZX-HY2.0-4PWZ-Y",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22388611"
+          }
+        ],
+        [
+          "MC-254-06-00-ST-SMD",
+          1,
+          "HDR-SMD_6P-P2.54-V-F-R2-C3_MC-254-06-00-ST-SMD",
+          "H1",
+          {
+            "Manufacturer Part": "MC-254-06-00-ST-SMD",
+            "Manufacturer": "Multicomp",
+            "Supplier": "LCSC",
+            "Supplier Part": "C35659740"
+          }
+        ],
+        [
+          "PAD",
+          40,
+          "PADPAD",
+          "PA1,PA2,PA3,PA4,PA5,PA6,PA7,PA8,PA9,PA10,PB1,PB2,PB3,PB4,PB5,PB6,PB7,PB8,PB9,PB10,PC1,PC2,PC3,PC4,PC5,PC6,PC7,PC8,PC9,PC10,PD1,PD2,PD3,PD4,PD5,PD6,PD7,PD8,PD9,PD10",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4.7kΩ",
+          2,
+          "R0201",
+          "R00,R01",
+          {
+            "Manufacturer Part": "CR0201JH0472G",
+            "Manufacturer": "LIZ(丽智电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C100182"
+          }
+        ],
+        [
+          "0Ω",
+          12,
+          "R0201",
+          "R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12",
+          {
+            "Manufacturer Part": "JR0201X08E",
+            "Manufacturer": "Ohmite",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5744001"
+          }
+        ],
+        [
+          "1kΩ",
+          40,
+          "R0201",
+          "RA1,RA2,RA3,RA4,RA5,RA6,RA7,RA8,RA9,RA10,RB1,RB2,RB3,RB4,RB5,RB6,RB7,RB8,RB9,RB10,RC1,RC2,RC3,RC4,RC5,RC6,RC7,RC8,RC9,RC10,RD1,RD2,RD3,RD4,RD5,RD6,RD7,RD8,RD9,RD10",
+          {
+            "Manufacturer Part": "CR0201JH0102G",
+            "Manufacturer": "LIZ(丽智电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C100150"
+          }
+        ],
+        [
+          "ATTINY1616-MNR",
+          4,
+          "ATTINY1616 VQFN-20-3X3MM-0.45PITCH",
+          "U1,U2,U3,U4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1767460312,
+      "createTime": 1767351403,
+      "histories": [],
+      "created_at": "2026-01-02 19:56:43",
+      "updated_at": "2026-01-04 02:11:52"
+    },
+    {
+      "uuid": "df6933a751229e390a3ec737f1850477",
+      "title": "PCB_PCB_WaterSensor_80mm_4",
+      "filename": "PCB_PCB_WaterSensor_80mm_4.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "updateTime": 1767517342,
+      "createTime": 1767517342,
+      "histories": [],
+      "created_at": "2026-01-04 18:02:22",
+      "updated_at": "2026-01-04 18:02:22"
+    }
+  ],
+  "sort": [],
+  "title": "PCB_WaterSensor_80mm_4",
+  "foldername": "PCB_WaterSensor_80mm_4",
+  "schfilename": "PCB_WaterSensor_80mm_4.json",
+  "schfilemtime": 1767517689420.4185
+}
